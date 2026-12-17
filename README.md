@@ -1,1 +1,1 @@
-![GIF](https://cdn.synx.vu/shared/hype/59683519a8074cd4838e47a2baa2c76b2f9aef14fd336f.gif)
+![GIF](https://cdn.synx.vu/shared/hype/02c467e0ef1cb2b77e690dcbc1428b9c23843675cf06ed47.webp)
