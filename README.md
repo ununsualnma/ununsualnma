@@ -1,2 +1,2 @@
-![GIF](https://cdn.synx.vu/shared/hype/02c467e0ef1cb2b77e690dcbc1428b9c23843675cf06ed47.webp)
+![GIF](https://cdn.synx.vu/shared/hype/26d7fd0ca3fc6b681efb9ccf0e84046b89257b42ab22881f.webp)
 hello
